@@ -365,7 +365,12 @@
             font-size: 0.85rem;
         }
 
-        @media print {
+        @page {
+        size: A4 landscape;
+        margin: 10mm;
+    }
+
+    @media print {
             body { background: white; padding: 0; }
             .no-print { display: none !important; }
             .page { padding: 0; max-width: 100%; }
